@@ -4,6 +4,10 @@ Ered Luin is a research and policy demo that organizes market observations into 
 
 This public repository contains documentation, generic packet types, an offline demonstration, synthetic sample data, and small integration examples. It does not contain the production intelligence engine, private policy implementation, orchestration, operational configuration, or transaction and wallet systems.
 
+## Project status
+
+**December 2, 2026.** The public offline demo and SDK type checks passed. Development continues in paper and shadow testing. Live wallet use and a customer-installable release are pending.
+
 ## What is here
 
 - A high-level [architecture overview](docs/architecture-overview.md) and [Buildathon description](docs/buildathon.md).
