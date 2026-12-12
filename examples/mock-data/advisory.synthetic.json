@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "id": "synthetic-advisory-001",
+  "createdAt": "2026-10-07T12:01:00.000Z",
+  "sourcePacketId": "synthetic-demo-001",
+  "advisoryOnly": true,
+  "summary": "One synthetic SAMPLE observation is available for review.",
+  "findings": [
+    {
+      "id": "synthetic-finding-001",
+      "statement": "The offline example recorded a value of 1 for SAMPLE.",
+      "evidenceIds": ["synthetic-observation-001"]
+    }
+  ]
+}

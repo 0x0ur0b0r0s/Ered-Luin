@@ -20,6 +20,7 @@ export async function requestNansenExample(path, body, {
 
   const response = await fetchImpl(url, {
     method: "POST",
+    redirect: "error",
     headers: {
       "content-type": "application/json",
       apikey: apiKey,

@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "demo": "node examples/offline-demo.mjs"
+    "demo": "node examples/offline-demo.mjs",
+    "test": "node --test examples/offline-demo.test.mjs"
   }
 }

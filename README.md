@@ -6,7 +6,7 @@ This public repository contains documentation, generic packet types, an offline 
 
 ## Project status
 
-**December 2, 2026.** The public offline demo and SDK type checks passed. Development continues in paper and shadow testing. Live wallet use and a customer-installable release are pending.
+**December 12, 2026.** The offline demo now traces an advisory finding to its synthetic source observation. Run `npm test` to check evidence handling and the example adapter offline. Development continues in paper and shadow testing. Live wallet use and a customer-installable release are pending.
 
 ## What is here
 
