@@ -1,14 +1,10 @@
-# Buildathon project description
+# Ered Luin Buildathon walkthrough
 
-Ered Luin explores how on-chain and other public observations can be presented as traceable evidence before a person makes a decision. The demonstration emphasizes provenance, freshness, clear uncertainty, and a visible boundary between an advisory summary and human authorization.
+A reader should be able to check the source of a claim without guessing which observation it describes. This demo makes that connection visible in a small, synthetic example.
 
-The public project is a conceptual, offline-friendly sample. Its mock observations are synthetic, and its policy example is intentionally small. The repository does not include production scoring, strategy, enforcement, custody, or execution systems.
+1. Open the [observation packet](../examples/mock-data/intelligence-packet.synthetic.json). Find the observation ID, source and timestamp.
+2. Open the [advisory](../examples/mock-data/advisory.synthetic.json). Match its `sourcePacketId` to the packet and its finding's `evidenceIds` to the observation.
+3. Run `npm run demo` from the repository root. Compare the returned `sources` with the finding.
+4. Run `npm test` to see how the example handles missing links, duplicate IDs and stale observations.
 
-## Demonstration flow
-
-1. Represent observations in an `EvidencePacket` with a source and observation time.
-2. Link an advisory `IntelligencePacket` to the evidence it summarizes.
-3. Surface stale or missing evidence for human review in the example workflow.
-4. Keep the result as a local demonstration artifact.
-
-The sample illustrates a product direction; it is not a claim of investment performance, production readiness, or live execution capability.
+All inputs are synthetic. The [offline demo](../README.md) makes no external requests and executes no transactions.

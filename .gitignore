@@ -1,11 +1,22 @@
-node_modules/
-dist/
-.env
-.env.*
-!.env.example
-coverage/
-
-# Local project material kept outside the public distribution
-/.private-migration/
-/.codex-remote-attachments/
-/*.docx
+# Keep additions to this example distribution explicit.
+*
+!/.gitignore
+!/.node-version
+!/README.md
+!/package.json
+!/docs/
+!/docs/architecture-overview.md
+!/docs/buildathon.md
+!/docs/hosted-api.md
+!/examples/
+!/examples/nansen-adapter.mjs
+!/examples/non-production-policy.mjs
+!/examples/offline-demo.mjs
+!/examples/offline-demo.test.mjs
+!/examples/mock-data/
+!/examples/mock-data/advisory.synthetic.json
+!/examples/mock-data/intelligence-packet.synthetic.json
+!/packages/
+!/packages/sdk/
+!/packages/sdk/index.d.ts
+!/packages/sdk/package.json

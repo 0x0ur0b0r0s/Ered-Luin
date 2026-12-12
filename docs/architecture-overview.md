@@ -1,16 +1,15 @@
-# Architecture overview
+# How the demo checks evidence
 
-Ered Luin's public demonstration shows a simple separation between evidence, advisory interpretation, and human review. The diagram describes the demonstration only; it is not a deployment map.
+A finding points to one or more observations by ID. The [example policy](../examples/non-production-policy.mjs) checks the observations before resolving those references.
 
 ```mermaid
 flowchart LR
-  A[Public or synthetic observations] --> B[Evidence packet]
-  B --> C[Advisory summary]
-  C --> D[Example review policy]
-  D --> E[Human review]
-  B --> F[Audit-friendly demo output]
+  A[Observation packet] --> C[Check evidence and references]
+  B[Advisory packet] --> C
+  C -->|Links resolve| D[Show supporting observations]
+  C -->|Missing or invalid evidence| E[Flag for review]
 ```
 
-The public packet interfaces preserve basic provenance and freshness labels. An advisory summary can refer to evidence, while the example policy only illustrates how missing or stale inputs can be surfaced for review. No component in this repository signs, broadcasts, or executes a transaction.
+The observation IDs must be unique. Each record needs a source, a valid observation time, a fresh label and simple attributes. The advisory must reference the same packet and every finding must link to existing evidence.
 
-The production implementation and its operational details are maintained separately and are not included here.
+The offline example reads the freshness label from the fixture. It does not query a live source or calculate market freshness. A successful check establishes that the example links resolve.

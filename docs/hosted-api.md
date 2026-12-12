@@ -1,7 +1,12 @@
-# Hosted service and installation notes
+# Using the packet types locally
 
-No hosted Ered Luin API or published SDK package is available from this repository today. The declarations in `packages/sdk/index.d.ts` can be used as a local type reference; they do not connect to a service.
+The [TypeScript declarations](../packages/sdk/index.d.ts) describe the offline examples. They include no client, authentication flow or hosted endpoint.
 
-When a hosted service is announced, its public documentation should specify the supported API version, authentication method, request and response schemas, rate limits, error behavior, and key-management guidance. Do not infer live endpoints or credentials from this example repository.
+| Type | Purpose |
+| --- | --- |
+| `EvidenceRecord` | A single observation with its source, time, freshness label and attributes |
+| `EvidencePacket` | A group of observations with a packet ID |
+| `IntelligenceFinding` | A statement and the IDs of supporting observations |
+| `IntelligencePacket` | An advisory summary and findings linked to one evidence packet |
 
-The offline demonstration has no install step beyond Node.js 20 or newer and runs with `npm run demo`.
+The declarations describe the expected shape. The [example policy](../examples/non-production-policy.mjs) checks the references at runtime. Follow the [walkthrough](buildathon.md) to try both valid and incomplete inputs.
